@@ -1,13 +1,14 @@
 {
   "stable": {
-    "version": "1.0.11",
-    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.11.zip",
-    "sha256": "70a10e189fd74a7d2ba2f505ae25e6ecc91dd53219e32a907283edbd1f5f5683",
-    "size": 434515,
+    "version": "1.0.12",
+    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.12.zip",
+    "sha256": "34013a48610c7d42d98d9d2c2381a0bd10792110f87822c9ac561ad4fc6f43e0",
+    "size": 435272,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Jauna poga “⇱ Izņemt no grupas” (arī labais klikšķis uz mapes): mape vairs nav šajā grupā, diskā nekas netiek mainīts. To var ar Ctrl+klikšķi apvienot ar citu grupu (“Apvienot atlasītās vienā mapē…”). Saglabājas arī pēc jaunas skenēšanas."
+        "Labots: pēc “Apvienot atlasītās” nosaukums pēc skenēšanas vairs netiek uzlikts visai lielajai grupai (piem., 71 Rīgas mape zem “Rīga Altonas muiža”). Pēc atjaunināšanas noskenē arhīvu no jauna.",
+        "Vairākas mapes var izņemt no grupas uzreiz: Ctrl/Shift+klikšķis mapju sarakstā vai labais klikšķis → “Atlasīt visas ? jāizlemj mapes”, tad “⇱ Izņemt no grupas”."
       ]
     }
   }
