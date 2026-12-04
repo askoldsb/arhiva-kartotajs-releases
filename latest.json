@@ -1,15 +1,13 @@
 {
   "stable": {
-    "version": "1.0.10",
-    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.10.zip",
-    "sha256": "349d22a4a395ab1eb5faa3febead411d22b2d24d36bfa277dab969a7b52a84d8",
-    "size": 433556,
+    "version": "1.0.11",
+    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.11.zip",
+    "sha256": "70a10e189fd74a7d2ba2f505ae25e6ecc91dd53219e32a907283edbd1f5f5683",
+    "size": 434515,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Pēc izpildes – kopsavilkums: kuras grupas NETIKA izpildītas un kāpēc (piem., dzeltenās), kļūdas. Grupas ar kļūdām netiek atzīmētas kā izpildītas.",
-        "Atjaunot atcelto: pēc noklusējuma atlasa visas pēdējā reizē atceltās izpildes, atkārto tās hronoloģiski, izlaiž jau izdarīto un apstājas pie kļūdām – vairs nerodas tūkstošiem kļūdu un tukšas mapes.",
-        "Atcelt visu vairs neatsauc jau atjaunotās izpildes otrreiz; pārvietošana neveido tukšas mapes, ja faila nav."
+        "Jauna poga “⇱ Izņemt no grupas” (arī labais klikšķis uz mapes): mape vairs nav šajā grupā, diskā nekas netiek mainīts. To var ar Ctrl+klikšķi apvienot ar citu grupu (“Apvienot atlasītās vienā mapē…”). Saglabājas arī pēc jaunas skenēšanas."
       ]
     }
   }
