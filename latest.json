@@ -1,13 +1,15 @@
 {
   "stable": {
-    "version": "1.0.9",
-    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.9.zip",
-    "sha256": "99b337cdb3f139e096328fa8e0430a7d5ddffc7496ec59d9c4a07ac34127e4df",
-    "size": 423736,
+    "version": "1.0.10",
+    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.10.zip",
+    "sha256": "349d22a4a395ab1eb5faa3febead411d22b2d24d36bfa277dab969a7b52a84d8",
+    "size": 433556,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Jauna poga “↷ Atjaunot atcelto…”: atsauktās izpildes (piem., pēc “Atcelt visu”) var izdarīt no jauna – atlasi sarakstā, kuras."
+        "Pēc izpildes – kopsavilkums: kuras grupas NETIKA izpildītas un kāpēc (piem., dzeltenās), kļūdas. Grupas ar kļūdām netiek atzīmētas kā izpildītas.",
+        "Atjaunot atcelto: pēc noklusējuma atlasa visas pēdējā reizē atceltās izpildes, atkārto tās hronoloģiski, izlaiž jau izdarīto un apstājas pie kļūdām – vairs nerodas tūkstošiem kļūdu un tukšas mapes.",
+        "Atcelt visu vairs neatsauc jau atjaunotās izpildes otrreiz; pārvietošana neveido tukšas mapes, ja faila nav."
       ]
     }
   }
