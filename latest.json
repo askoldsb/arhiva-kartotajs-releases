@@ -1,14 +1,13 @@
 {
   "stable": {
-    "version": "1.0.12",
-    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.12.zip",
-    "sha256": "34013a48610c7d42d98d9d2c2381a0bd10792110f87822c9ac561ad4fc6f43e0",
-    "size": 435272,
+    "version": "1.0.13",
+    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.13.zip",
+    "sha256": "89dee4412149c21856f5e10360a41f5206bb130ac98ae389a02b736cdad4cb05",
+    "size": 436385,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Labots: pēc “Apvienot atlasītās” nosaukums pēc skenēšanas vairs netiek uzlikts visai lielajai grupai (piem., 71 Rīgas mape zem “Rīga Altonas muiža”). Pēc atjaunināšanas noskenē arhīvu no jauna.",
-        "Vairākas mapes var izņemt no grupas uzreiz: Ctrl/Shift+klikšķis mapju sarakstā vai labais klikšķis → “Atlasīt visas ? jāizlemj mapes”, tad “⇱ Izņemt no grupas”."
+        "Lielā Rīgas grupa vairs nesaucas pēc vienas mapes (Rīga Doms / Švarcmuiža); pilsēta ar daudziem objektiem – jāpārbauda; agrāki lēmumi attiecas tikai uz savām mapēm"
       ]
     }
   }
