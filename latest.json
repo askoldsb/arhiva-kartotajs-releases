@@ -1,13 +1,13 @@
 {
   "stable": {
-    "version": "1.0.8",
-    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.8.zip",
-    "sha256": "2397303b6ea9a23cae9751ffc8f41f01bf9fee036dfe916d074cee69f82a8e05",
-    "size": 422640,
+    "version": "1.0.9",
+    "url": "https://raw.githubusercontent.com/askoldsb/arhiva-kartotajs-releases/main/releases/arhiva-kartotajs-1.0.9.zip",
+    "sha256": "99b337cdb3f139e096328fa8e0430a7d5ddffc7496ec59d9c4a07ac34127e4df",
+    "size": 423736,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "“Izpildīt visas gatavās grupas” vairs klusi neizlaiž dzeltenās (jāpārbauda) grupas: parāda to sarakstu un piedāvā izpildīt arī tās – mapes ar “? jāizlemj” netiek aiztiktas, pārējās tiek apvienotas."
+        "Jauna poga “↷ Atjaunot atcelto…”: atsauktās izpildes (piem., pēc “Atcelt visu”) var izdarīt no jauna – atlasi sarakstā, kuras."
       ]
     }
   }
